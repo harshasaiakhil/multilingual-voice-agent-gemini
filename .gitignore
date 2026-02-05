@@ -1,0 +1,12 @@
+# Node
+node_modules/
+frontend/voice-ui/node_modules/
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# OS
+.DS_Store
+Thumbs.db
